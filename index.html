@@ -3,140 +3,189 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>清澄白川・アーティゾン美術館観光しおり</title>
+  <title>東京アートと清澄白川エリア散策プラン</title>
   <style>
-    body {
-      font-family: "Yu Gothic UI", sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f4f4f8;
-      color: #222;
+    :root {
+      --bg: #f4f4f8;
+      --card: #ffffff;
+      --text: #222222;
+      --muted: #5f6b7a;
+      --primary: #4c6ef5;
+      --secondary: #15aabf;
+      --schedule-bg: #eef4ff;
+      --note-bg: #fff7e6;
+      --note-border: #f08a24;
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
     }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Yu Gothic UI", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
     header {
-      background: linear-gradient(135deg, #4c6ef5, #15aabf);
-      color: white;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #ffffff;
       padding: 40px 20px;
       text-align: center;
     }
+
     header h1 {
       margin: 0;
       font-size: 2.4rem;
     }
+
     header p {
-      margin: 12px 0 0;
+      max-width: 760px;
+      margin: 12px auto 0;
       font-size: 1rem;
-      opacity: 0.88;
+      line-height: 1.7;
+      opacity: 0.92;
     }
+
     .container {
       max-width: 980px;
       margin: 30px auto;
       padding: 0 20px 40px;
     }
+
     .section {
-      background: white;
-      border-radius: 18px;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
       margin-bottom: 26px;
       overflow: hidden;
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: var(--shadow);
     }
+
     .section img {
-      width: 100%;
       display: block;
+      width: 100%;
+      height: clamp(240px, 28vw, 300px);
       object-fit: cover;
-      height: 260px;
+      object-position: center;
     }
+
     .section-content {
       padding: 24px;
     }
+
     .section-content h2 {
-      margin-top: 0;
+      margin: 0 0 12px;
       color: #1f2937;
+      font-size: 1.9rem;
     }
+
     .section-content p {
-      line-height: 1.75;
       margin: 12px 0;
+      line-height: 1.75;
     }
+
     .schedule {
       display: grid;
-      grid-template-columns: 100px 1fr;
-      gap: 12px 24px;
-      align-items: start;
+      grid-template-columns: 1fr;
+      gap: 16px;
       margin-top: 18px;
     }
+
     .schedule-item {
-      background: #eef4ff;
+      height: 100%;
+      padding: 18px;
       border-radius: 14px;
-      padding: 16px;
+      background: var(--schedule-bg);
     }
+
     .schedule-item h3 {
       margin: 0 0 8px;
       font-size: 1.05rem;
     }
+
     .schedule-item p {
       margin: 0;
+      color: #243245;
     }
+
     .notes {
-      background: #fff7e6;
-      border-left: 6px solid #f08a24;
+      margin-top: 22px;
       padding: 18px 20px;
-      border-radius: 0 0 18px 18px;
-      margin-top: 0;
+      border-left: 6px solid var(--note-border);
+      border-radius: 14px;
+      background: var(--note-bg);
     }
+
     .notes h3 {
-      margin-top: 0;
+      margin: 0 0 8px;
     }
+
     footer {
-      text-align: center;
-      color: #666;
       padding: 20px 0;
+      text-align: center;
       font-size: 0.95rem;
+      color: #666666;
     }
+
     @media (max-width: 720px) {
-      .schedule {
-        grid-template-columns: 1fr;
-      }
       header h1 {
         font-size: 2rem;
+      }
+
+      .section img {
+        height: clamp(220px, 52vw, 260px);
+      }
+
+      .section-content {
+        padding: 20px;
+      }
+
+      .section-content h2 {
+        font-size: 1.6rem;
       }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>清澄白川周辺観光しおり</h1>
-    <p>アーティゾン美術館 → 清澄白川でランチ → 清澄庭園 → 富岡八幡宮 の順でめぐる日帰りコース</p>
+    <h1>東京アートと清澄白川エリア散策プラン</h1>
+    <p>アーティゾン美術館、清澄白川でのランチ、清澄庭園、富岡八幡宮をめぐる日帰りコースです。</p>
   </header>
+
   <div class="container">
     <section class="section">
-      <img src="shrine.png" alt="Museum interior or modern museum exterior">
+      <img src="./museum.png" alt="Museum interior or modern museum exterior">
       <div class="section-content">
         <h2>1. アーティゾン美術館</h2>
         <p>京橋にあるアーティゾン美術館は、最新のアートと歴史的名画が揃う美術館です。ゆったりとした展示空間で、常設展と企画展を楽しめます。</p>
         <div class="schedule">
           <div class="schedule-item">
             <h3>10:00</h3>
-            <p>入館・チケット購入。まずはミュージアムショップやカフェの配置を確認。</p>
+            <p>入館・チケット確認。まずはミュージアムショップやカフェの場所を確認。</p>
           </div>
           <div class="schedule-item">
             <h3>10:15</h3>
-            <p>常設展示をじっくり観覧。国内外の近現代アートを鑑賞。</p>
+            <p>常設展示をじっくり鑑賞。印象派から現代アートまで幅広く楽しめます。</p>
           </div>
           <div class="schedule-item">
             <h3>11:30</h3>
-            <p>企画展へ移動。特別展示があれば時間を使って鑑賞。</p>
+            <p>鑑賞後は移動前にひと休み。音声ガイドや図録を見返すのもおすすめです。</p>
           </div>
         </div>
         <div class="notes">
           <h3>メモ</h3>
-          <p>美術館の入館時間は公式サイトで確認。写真撮影可否や展示保存のための注意もチェックしましょう。</p>
+          <p>美術館の入館時間は公式サイトで確認がおすすめです。混雑状況や企画展情報もチェックしておくと安心です。</p>
         </div>
       </div>
     </section>
+
     <section class="section">
-      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Lunch at a cafe or restaurant">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Lunch at a cafe or restaurant">
       <div class="section-content">
         <h2>2. 清澄白川でランチ</h2>
-        <p>清澄白川エリアはカフェや食堂が豊富。アート巡りの合間に落ち着けるお店でランチを楽しみましょう。</p>
+        <p>清澄白川エリアはカフェや食堂が豊富。アート巡りの合間に、落ち着けるお店でランチを楽しみましょう。</p>
         <div class="schedule">
           <div class="schedule-item">
             <h3>12:30</h3>
@@ -153,63 +202,66 @@
         </div>
         <div class="notes">
           <h3>おすすめ</h3>
-          <p>混雑が予想されるので、事前予約や早めの入店が安心です。地元のコーヒーショップで休憩も良いでしょう。</p>
+          <p>人気店は並ぶことがあるので、開店時間や混雑時間を避けると動きやすいです。コーヒーショップ巡りも相性が良いエリアです。</p>
         </div>
       </div>
     </section>
+
     <section class="section">
-      <img src="./museum.png" alt="Japanese garden landscape">
+      <img src="./garden.png" alt="Japanese garden landscape">
       <div class="section-content">
         <h2>3. 清澄庭園</h2>
         <p>江戸時代から続く庭園。日本庭園の美しい池泉回遊式庭園で、四季の風景が楽しめます。散策に最適なスポットです。</p>
         <div class="schedule">
           <div class="schedule-item">
             <h3>14:20</h3>
-            <p>清澄庭園に到着。入園料を支払い、庭園マップを手に入れます。</p>
+            <p>清澄庭園に到着。入口で園内マップを確認してから散策開始。</p>
           </div>
           <div class="schedule-item">
             <h3>14:30</h3>
-            <p>池や茶室、橋を巡りながらゆったり散策。写真撮影にもおすすめ。</p>
+            <p>池のまわりや石組みを見ながらゆったり散策。写真撮影にも向いています。</p>
           </div>
           <div class="schedule-item">
             <h3>15:15</h3>
-            <p>庭園内のベンチで休憩。園内の景色を眺めながらリラックス。</p>
+            <p>園内のベンチで休憩。天気が良ければ水辺の景色を眺めながらリラックスできます。</p>
           </div>
         </div>
         <div class="notes">
-          <h3>注意</h3>
-          <p>園内は舗装が一部不規則な箇所があるため、歩きやすい靴がおすすめです。</p>
+          <h3>ポイント</h3>
+          <p>庭園は歩きやすい靴がおすすめです。日差しが強い日は帽子や飲み物があると快適です。</p>
         </div>
       </div>
     </section>
+
     <section class="section">
-      <img src="garden.png" alt="Shrine torii gate and shrine buildings">
+      <img src="./shrine.png" alt="Shrine torii gate and shrine buildings">
       <div class="section-content">
         <h2>4. 富岡八幡宮</h2>
         <p>清澄白川エリアの歴史ある神社。大きな社殿と落ち着いた雰囲気の境内を歩き、参拝します。御朱印も人気です。</p>
         <div class="schedule">
           <div class="schedule-item">
             <h3>15:40</h3>
-            <p>富岡八幡宮へ移動。庭園から歩いてすぐに到着します。</p>
+            <p>富岡八幡宮へ移動。庭園から徒歩でもアクセスしやすい距離です。</p>
           </div>
           <div class="schedule-item">
             <h3>15:50</h3>
-            <p>境内を散策しながら参拝。歴史ある建物と空気感を味わいます。</p>
+            <p>境内を散策しながら参拝。歴史ある雰囲気と見どころをゆっくり楽しめます。</p>
           </div>
           <div class="schedule-item">
             <h3>16:10</h3>
-            <p>御朱印を受けるか、付近のカフェへ立ち寄るのもおすすめです。</p>
+            <p>御朱印やお守りをいただく場合は、授与所の受付時間も確認しておくと安心です。</p>
           </div>
         </div>
         <div class="notes">
           <h3>プラスα</h3>
-          <p>近隣には清澄庭園や深川資料館のほか、周辺散策スポットが点在しています。</p>
+          <p>時間に余裕があれば、周辺の下町らしい街並みも一緒に散策すると締めくくりにぴったりです。</p>
         </div>
       </div>
     </section>
   </div>
+
   <footer>
-    <p>このページは清澄白川エリアの半日観光プランです。交通状況や施設の営業時間は当日ご確認ください。</p>
+    <p>このページは東京アートと清澄白川エリアの1日プランです。営業時間や拝観情報は事前にご確認ください。</p>
   </footer>
 </body>
 </html>
