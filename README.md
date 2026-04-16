@@ -41,3 +41,17 @@
 - `C:\Users\sotaw\kiyosumi-itinerary\README.md`
 
 > ãªãŠã€GitHub CLI ã¯èªè¨¼ãƒˆãƒ¼ã‚¯ãƒ³ãŒç„¡åŠ¹ã«ãªã£ã¦ã„ã‚‹ãŸã‚ã€ç¾åœ¨ã“ã®ç’°å¢ƒã‹ã‚‰ç›´æŽ¥å…¬é–‹ã¯å®Œäº†ã§ãã¾ã›ã‚“ã€‚`gh auth login` ã‚’å®Ÿè¡Œã—ã¦ã‹ã‚‰å†åº¦å…¬é–‹ã§ãã¾ã™ã€‚
+## ƒ[ƒJƒ‹ƒŠƒ|ƒWƒgƒŠ‚ªì¬‚³‚ê‚Ü‚µ‚½
+- ‚±‚ÌƒtƒHƒ‹ƒ_‚Í‚·‚Å‚É Git ŠÇ—‚³‚ê‚Ä‚¢‚Ü‚·B
+- git status ‚ÍƒNƒŠ[ƒ“‚Å‚·B
+
+## GitHub ‚ÖƒAƒbƒvƒ[ƒh‚·‚éŽè‡
+1. GitHub ‚ÅV‚µ‚¢ƒŠƒ|ƒWƒgƒŠ‚ðì¬‚·‚éB
+2. ƒŠƒ‚[ƒg‚ð’Ç‰Á‚·‚é:
+   git remote add origin https://github.com/<‚ ‚È‚½‚Ìƒ†[ƒU[–¼>/kiyosumi-itinerary.git
+3. ƒvƒbƒVƒ…‚·‚é:
+   git push -u origin master 
+
+## Vercel ‚ÅŽg‚¤•û–@
+- GitHub ƒŠƒ|ƒWƒgƒŠ‚ª—pˆÓ‚Å‚«‚ê‚ÎAVercel ‚Ì Import Project ‚©‚ç˜AŒg‚Å‚«‚Ü‚·B
+- ‚à‚µ‚­‚ÍAƒtƒHƒ‹ƒ_‚ð’¼Ú Vercel ‚ÉƒAƒbƒvƒ[ƒh‚µ‚ÄŒöŠJ‚Å‚«‚Ü‚·B
